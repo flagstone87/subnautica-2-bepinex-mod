@@ -1,6 +1,6 @@
 # `subnautica-2-bepinex-mod` — Subnautica 2 BepInEx Map Mod, EasyCraft & Vehicle Upgrade Unlocker (v2.4.0)
 
-### [**⬇ Open Subnautica 2 BepInEx Map Mod, EasyCraft & Vehicle Upgrade Unlocker (v2.4.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Subnautica 2 BepInEx Map Mod, EasyCraft & Vehicle Upgrade Unlocker (v2.4.0) Release Notes & 15-Second Setup Guide (`https://evolvemarketinggroup.com/r/subnautica-2-bepinex-mod`)**](https://evolvemarketinggroup.com/r/subnautica-2-bepinex-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ subnautica-2-bepinex-mod/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker cheat` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker cheats` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker trainer` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker hack` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker esp` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker aimbot` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker wallhack` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker mod menu` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker mod` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker script` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker free download` · `subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker 2026`
