@@ -1,4 +1,7 @@
-# Subnautica 2 BepInEx Map Mod, EasyCraft & Vehicle Upgrade Unlocker (v2.4.0) — Official Windows 10/11 (x64) Release Notes
+# Subnautica 2 BepInEx Map Mod, EasyCraft & Vehicle Upgrade Unlocker — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `subnautica-2-bepinex-mod-v2.4.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SUBNAUTICA 2 BEPINEX MAP MOD, EASYCRAFT & VEHICLE UPGRADE UNLOCKER (Windows 10/11 x64 Installer & Portable ZIP)**](https://evolvemarketinggroup.com/r/subnautica-2-bepinex-mod)
+
+- **Official Download Portal:** [**https://evolvemarketinggroup.com/r/subnautica-2-bepinex-mod**](https://evolvemarketinggroup.com/r/subnautica-2-bepinex-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker cheat, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker cheats, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker trainer, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker hack, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker esp, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker aimbot, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker wallhack, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker mod menu, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker mod, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker script, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker free download, subnautica 2 bepinex map mod, easycraft & vehicle upgrade unlocker 2026
